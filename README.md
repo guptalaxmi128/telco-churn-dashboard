@@ -5,7 +5,7 @@ Interactive dashboard analysing why telecom customers leave, built with Python, 
 
 **Live dashboard:** https://laxmi-telco-churn-analysis.streamlit.app
 
-![Dashboard Screenshot](dashboard.png)
+![Dashboard Screenshot](dashboard1.png)
 
 ## Overview
 Analysis of 7,043 telecom customers to find which customer groups churn the most. The overall churn rate is 26.5%.
